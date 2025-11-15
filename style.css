@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Just+Me+Again+Down+Here&display=swap');
+
+*{
+    padding: 0;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 40px;
+    font-family: 'Just Me Again Down Here';
+}
+
+.container{
+    padding: 50px 80px;
+    margin: 0 auto;   
+}
+
+.nav{
+    display: flex;
+    text-align: center;
+}
+
+.nav__link{
+    text-decoration: none;
+    color: black;
+}
